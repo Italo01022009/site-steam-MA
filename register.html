@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Cadastrar — STEAM</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="page-shell login-shell">
+      <header class="store-header compact">
+        <div class="store-brand">
+          <a class="brand-logo" href="index.html">STEAM</a>
+        </div>
+        <div class="store-actions">
+          <a class="link" href="login.html">Iniciar sessão</a>
+          <a class="link" href="index.html">Voltar</a>
+        </div>
+      </header>
+
+      <main class="auth-grid">
+        <section class="auth-panel">
+          <h1>Criar conta</h1>
+          <p>Use seu e-mail ou Google para criar uma conta no estilo Steam.</p>
+
+          <div id="pageMessage" class="message"></div>
+
+          <form id="registerForm" class="form-group">
+            <label class="field-label">E-mail</label>
+            <input id="reg-email" type="email" placeholder="E-mail" required>
+            <label class="field-label">Senha</label>
+            <input id="reg-password" type="password" placeholder="Senha" required minlength="6">
+            <button class="button" type="submit">Criar conta</button>
+          </form>
+
+          <a class="link secondary-link" href="login.html">Já tenho conta? Iniciar sessão</a>
+        </section>
+
+        <aside class="auth-sidebar">
+          <div class="sidebar-card">
+            <h2>Registro rápido</h2>
+            <button id="googleRegisterBtn" type="button" class="button google">Cadastrar com Google</button>
+            <div class="divider"><span>ou</span></div>
+            <p>Receba um código no seu e-mail para confirmar sua conta.</p>
+            <input id="verify-email" type="email" placeholder="E-mail para código">
+            <button id="sendCodeBtn" type="button" class="button secondary">Enviar código</button>
+            <input id="verify-code" type="text" placeholder="Código de verificação">
+            <button id="verifyCodeBtn" type="button" class="button">Verificar código</button>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script type="module" src="auth.js"></script>
+  </body>
+</html>

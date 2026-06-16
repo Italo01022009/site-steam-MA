@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Steam — Loja Principal</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="store-header">
+        <div class="store-brand">
+          <a class="brand-logo" href="dashboard.html">STEAM</a>
+          <nav class="store-menu">
+            <a href="#">Loja</a>
+            <a href="#">Comunidade</a>
+            <a href="#">Conversa</a>
+            <a href="#">Suporte</a>
+          </nav>
+        </div>
+        <div class="store-actions">
+          <span class="user-tag" id="userTag">Usuário</span>
+          <button id="logoutBtn" class="button secondary small">Sair</button>
+        </div>
+      </header>
+
+      <section class="store-hero home-hero">
+        <div class="hero-text">
+          <span class="eyebrow">Bem-vindo</span>
+          <h1>Você está conectado</h1>
+          <p>Aqui está sua área principal após o login, com visual inspirado na loja Steam.</p>
+          <p id="welcome"></p>
+        </div>
+        <div class="hero-card promo-card">
+          <div class="hero-card-copy">
+            <strong>FINAL FANTASY VII REMAKE</strong>
+            <p>Extremamente positivas (1.606 análises)</p>
+            <span class="discount">-65% R$ 61,21</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="store-highlights">
+        <div class="section-header">
+          <h2>Destaques e recomendados</h2>
+        </div>
+        <div class="highlight-panel dashboard-highlights">
+          <div class="highlight-main"></div>
+          <div class="highlight-side">
+            <div class="small-card"></div>
+            <div class="small-card"></div>
+            <div class="small-card"></div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="store-footer">
+        <p>Área principal inspirada na Steam com navegação parecida à loja.</p>
+      </footer>
+    </div>
+
+    <script type="module" src="auth.js"></script>
+  </body>
+</html>

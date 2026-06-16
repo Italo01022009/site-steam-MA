@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Entrar — STEAM</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="page-shell login-shell">
+      <header class="store-header compact">
+        <div class="store-brand">
+          <a class="brand-logo" href="index.html">STEAM</a>
+        </div>
+        <div class="store-actions">
+          <a class="link" href="register.html">Criar conta</a>
+          <a class="link" href="index.html">Voltar</a>
+        </div>
+      </header>
+
+      <main class="auth-grid">
+        <section class="auth-panel">
+          <h1>Iniciar sessão</h1>
+          <p>Use e-mail e senha, Google ou código enviado por e-mail para entrar.</p>
+
+          <div id="pageMessage" class="message"></div>
+
+          <form id="loginForm" class="form-group">
+            <label class="field-label">Nome de usuário ou e-mail</label>
+            <input id="email" type="email" placeholder="E-mail" required>
+            <label class="field-label">Senha</label>
+            <input id="password" type="password" placeholder="Senha" required minlength="6">
+            <label class="remember"><input type="checkbox"> Lembre-me</label>
+            <button class="button" type="submit">Iniciar sessão</button>
+          </form>
+
+          <a class="link secondary-link" href="reset-password.html">Não consigo iniciar a sessão</a>
+        </section>
+
+        <aside class="auth-sidebar">
+          <div class="sidebar-card">
+            <h2>Entrar com Google</h2>
+            <button id="googleLoginBtn" type="button" class="button google">Entrar com Google</button>
+            <div class="divider"><span>ou</span></div>
+            <p>Receba um código no seu e-mail e acesse sem senha.</p>
+            <input id="verify-email" type="email" placeholder="E-mail para código">
+            <button id="sendCodeBtn" type="button" class="button secondary">Enviar código</button>
+            <input id="verify-code" type="text" placeholder="Código de verificação">
+            <button id="verifyCodeBtn" type="button" class="button">Verificar código</button>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script type="module" src="auth.js"></script>
+  </body>
+</html>
